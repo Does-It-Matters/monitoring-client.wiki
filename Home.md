@@ -21,7 +21,7 @@
 
 ## 4. Architecture Design
 ### 1st iteration 
-- [ ] 설계 (24.09.27. ~ )
+- [ ] 설계 [[go!|04_001. 설계]] (24.09.27. ~ )
 
 ### study
 - [ ] swing과 event bus 공부 [[go!|04_study_001. swing과 event bus 공부]] (24.09.29. ~ )
