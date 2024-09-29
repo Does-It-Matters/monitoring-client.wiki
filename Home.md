@@ -23,6 +23,7 @@
 ### 1st iteration 
 
 ### study
+- [ ] swing과 event bus 공부 (24.09.29. ~ )
 
 ## 5. Detailed Design
 ### 1st iteration 
