@@ -23,6 +23,9 @@
 ### 1st iteration 
 - [x] 분석 [[go!|03_001. 분석]] (24.09.25.)
 
+### 2nd iteration
+- [x] 큰 변화는 없지만 해야 할 내용 정리 [[go!|03_002. 현재 iteration에서 개발 중심으로 재분석]] (24.09.30.)
+
 ### study
 
 
@@ -30,11 +33,16 @@
 ### 1st iteration 
 - [x] 설계 [[go!|04_001. 설계]] (24.09.27. ~ 24.09.29.)
 
+### 2nd iteration 
+- [x] 첫 설계와 동일한 일자로, 기존 설계와 동일 (24.09.29.)
+
 ### study
 - [x] swing과 event bus 공부 시도 but JavaFX로 선회 [[go!|04_study_001. swing과 event bus 공부]] (24.09.29.)
 
 ## 5. Detailed Design
 ### 1st iteration 
+### 2nd iteration 
+- [ ] 계층에 대한 상세 디자인 (24.09.30.)
 
 ### study
 
