@@ -8,8 +8,6 @@
 - [x] 피드백 있는 폭포수 모델로 개발 프로세스 전환 [[go!|01_003. 피드백 있는 폭포수 모델로 개발 프로세스 전환]] (24.09.30.)
 - [x] 자바 기반 객체지향, 병렬, 동기, 비동기 처리에서 시작 [[go!|01_004. 자바 기반 객체지향, 병렬, 동기, 비동기 처리에서 시작]] (24.09.30.)
 
-### study
-
 ## 2. Requirements Definition
 ### 1st iteration 
 - [x] 요구사항 정의 [[go!|02_001. 요구사항 정의]] (24.09.25.)
@@ -17,17 +15,12 @@
 ### 2rd iteration
 - [x] GUI 요구사항 구체화 [[go!|02_002. GUI 요구사항 구체화]] (24.09.30.)
 
-### study
-
 ## 3. Analysis
 ### 1st iteration 
 - [x] 분석 [[go!|03_001. 분석]] (24.09.25.)
 
 ### 2nd iteration
 - [x] 큰 변화는 없지만 해야 할 내용 정리 [[go!|03_002. 현재 iteration에서 개발 중심으로 재분석]] (24.09.30.)
-
-### study
-
 
 ## 4. Architecture Design
 ### 1st iteration 
@@ -44,14 +37,8 @@
 ### 2nd iteration 
 - [ ] 계층에 대한 상세 디자인 (24.09.30.)
 
-### study
-
 ## 6. Development
 ### 1st iteration 
 
-### study
-
 ## 7. Testing
 ### 1st iteration 
-
-### study
