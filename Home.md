@@ -35,10 +35,11 @@
 ## 5. Detailed Design
 ### 1st iteration 
 ### 2nd iteration 
-- [ ] 계층에 대한 상세 디자인 (24.09.30.)
+- [x] 계층에 대한 상세 디자인 [[go!|05_001. 계층에 대한 상세 디자인]] (24.09.30.)
 
 ## 6. Development
 ### 1st iteration 
+- [ ] 기존 클라이언트 코드를 상세 디자인에 맞춰 Scala로 전환 (24.09.30. ~ )
 
 ## 7. Testing
 ### 1st iteration 
