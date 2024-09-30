@@ -4,6 +4,10 @@
 - [x] 개발 배경, 목적, 개발 프로세스, 툴, 언어, 기술, 문서화 등 첫 계획 [[go!|01_001. 첫 계획]] (24.09.24.)
 - [x] 서비스 분리 계획 [[go!|01_002. 서비스 분리 계획]] (24.09.24.)
 
+### 2rd iteration 
+- [ ] 피드백 있는 폭포수 모델로 개발 프로세스 전환 (24.09.30.)
+- [ ] 각 계층에 대한 계획 (24.09.30.)
+
 ### study
 
 ## 2. Requirements Definition
@@ -21,10 +25,10 @@
 
 ## 4. Architecture Design
 ### 1st iteration 
-- [ ] 설계 [[go!|04_001. 설계]] (24.09.27. ~ )
+- [x] 설계 [[go!|04_001. 설계]] (24.09.27. ~ 24.09.29.)
 
 ### study
-- [ ] swing과 event bus 공부 [[go!|04_study_001. swing과 event bus 공부]] (24.09.29. ~ )
+- [x] swing과 event bus 공부 시도 but JavaFX로 선회 [[go!|04_study_001. swing과 event bus 공부]] (24.09.29.)
 
 ## 5. Detailed Design
 ### 1st iteration 
