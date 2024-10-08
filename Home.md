@@ -43,3 +43,4 @@
 
 ## 7. Testing
 ### 1st iteration 
+- [ ] ScalaTest로 BDD 스타일 테스트 코드 작성 (24.10.08. ~ )
