@@ -39,8 +39,10 @@
 
 ## 6. Development
 ### 1st iteration 
+### 2rd iteration 
 - [ ] 기존 클라이언트 코드를 상세 디자인에 맞춰 Scala로 전환 (24.09.30. ~ )
 
 ## 7. Testing
 ### 1st iteration 
+### 2rd iteration 
 - [ ] ScalaTest로 BDD 스타일 테스트 코드 작성 (24.10.08. ~ )
